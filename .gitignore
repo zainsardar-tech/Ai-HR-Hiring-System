@@ -1,0 +1,21 @@
+# Environments
+.env
+
+# Virtual environments
+.venv
+venv/
+env/
+
+# Python compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Database
+*.db
+*.sqlite3
+ai_hr_hiring.db
+
+# OS generated files
+.DS_Store
+Thumbs.db
